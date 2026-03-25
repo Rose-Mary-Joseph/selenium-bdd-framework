@@ -1,0 +1,26 @@
+# Build output — Maven generates this, never commit
+target/
+
+# IDE files — these are personal settings, differ per developer
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs — generated at runtime
+logs/
+*.log
+
+# Reports — generated, not source code
+reports/
+allure-history/
+allure-report/
+
+# Environment files — may contain secrets
+.env

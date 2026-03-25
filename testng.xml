@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BDD Test Suite" verbose="1" data-provider-thread-count="3">
+
+    <!--
+        data-provider-thread-count="3" means:
+        Up to 3 scenarios run simultaneously.
+        
+        Each thread gets its own browser via DriverFactory's ThreadLocal.
+        
+        Start with 2-3 threads. Too many threads on a laptop = 
+        slow performance and flaky tests. On CI servers you can go higher.
+        
+        verbose="1" controls TestNG's console output detail (0=silent, 10=max)
+    -->
+
+    <test name="Cucumber BDD Tests">
+        <classes>
+            <class name="com.automation.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
